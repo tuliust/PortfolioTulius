@@ -37,11 +37,11 @@ Manter código, CMS, produção e a documentação **coerentes após cada mudan�
 
 Se a mudança alterar **o mapa documental**, atualizar também [`docs/README.md`](../README.md), o [guia para IA](GUIA_USO_POR_IA.md) e, apenas se necessário, [`AGENTS.md`](../../AGENTS.md). Não modificar o termo histórico de encerramento das etapas 01–05; novos ciclos têm seus próprios SHAs.
 
-## Fontes privadas do Projeto ChatGPT
+## Fonte de orientação do Projeto ChatGPT
 
-As cinco fontes Markdown anexadas ao Projeto ChatGPT são **snapshots privados**, não links sincronizados com o GitHub. O protocolo de manutenção e as informações técnicas públicas atualizadas ficam **no GitHub**; em caso de divergência, consultar a `main` e os serviços efetivos por SHA antes de usar anexos antigos.
+**Política de fontes a partir de 29/11/2026:** um único README de orientação no Projeto ChatGPT, apontando para a documentação canônica viva da main. Os cinco snapshots privados anteriores devem ser preservados fora das fontes ativas, em arquivo privado; nunca publicados integralmente no Git público. A substituição na interface do Projeto é manual, não realizada pelo GitHub. Se uma tarefa precisar de contexto editorial ou evidência privada não presente nos guias, solicitar acesso ao arquivo privado pertinente; não inferir nem publicar. Não recriar snapshots ativos por rotina.
 
-Se houver nova informação **privada de produto** que não possa ir ao GitHub, consolidar o arquivo privado temático pertinente e indicar expressamente a necessidade de substituí-lo nas Fontes do projeto. Não publicar links privados, backups, tokens, dumps, fontes tipográficas ou informações confidenciais em repositório público.
+O [guia Leia primeiro](../01-projeto/LEIA_PRIMEIRO_PORTFOLIOTULIUS.md) e o [índice](../README.md) roteiam os cinco domínios temáticos. Alterações materiais devem ser registradas nos guias canônicos, não duplicadas no README privado. Se o mapa mudar, orientar atualização do apontador. Não publicar links privados, backups, tokens, dumps, fontes tipográficas ou informações confidenciais.
 
 ## Checagem para encerrar cada intervenção
 

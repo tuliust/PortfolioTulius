@@ -1,5 +1,11 @@
 # Guia para ChatGPT, Codex e outras IAs
 
+## Fonte única de orientação — 29/11/2026
+
+**Política de fontes a partir de 29/11/2026:** um único README de orientação no Projeto ChatGPT, apontando para a documentação canônica viva da main. Os cinco snapshots privados anteriores devem ser preservados fora das fontes ativas, em arquivo privado; nunca publicados integralmente no Git público. A substituição na interface do Projeto é manual, não realizada pelo GitHub. Se uma tarefa precisar de contexto editorial ou evidência privada não presente nos guias, solicitar acesso ao arquivo privado pertinente; não inferir nem publicar. Não recriar snapshots ativos por rotina.
+
+Começar por [Leia primeiro](../01-projeto/LEIA_PRIMEIRO_PORTFOLIOTULIUS.md).
+
 ## Encerramento oficial do produto — 29/11/2026
 
 O desenvolvimento foi oficialmente encerrado por decisão do proprietário. Iniciar qualquer intervenção futura pelo [termo oficial](ENCERRAMENTO_OFICIAL_2026-11-29.md), [índice](../README.md), estado real por SHA e guia temático. Não transformar recomendações anteriores, missão Work ou standby em tarefas automáticas. Não considerar release, aceite administrativo ou deployment READY como certificação de todos os ensaios.

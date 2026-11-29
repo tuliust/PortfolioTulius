@@ -1,5 +1,11 @@
 # Testes, CI e homologação
 
+## Confirmação do CI do release — 29/11/2026
+
+Release estável [v1.0.0](https://github.com/tuliust/PortfolioTulius/releases/tag/v1.0.0) publicado em 29/11/2026 às 19:05:39 UTC, não draft nem pre-release, marcado latest; tag aponta ao SHA `4f8c5a43b8efe101e0a06c8c391848f0a15b273c` (commit de encerramento exclusivamente documental). [Validate #46298620882](https://github.com/tuliust/PortfolioTulius/actions/runs/46298620882) e [Export Docs #46298620873](https://github.com/tuliust/PortfolioTulius/actions/runs/46298620873) SUCCESS nesse SHA. Vercel Production READY no mesmo SHA (deployment `dpl_jkBRZbhp7GkAD7N6LEmxza6iGjqX`), domínio principal e WWW. Supabase ACTIVE_HEALTHY na consulta. Não houve nova P3 nesse SHA documental; a evidência funcional de `b3460b1` permanece distinta. A tag não deve ser movida por futuras atualizações documentais.
+
+Não houve nova homologação visual, de escrita autenticada ou recuperação real nesta conferência.
+
 ## Encerramento oficial do produto — 29/11/2026
 
 Referência técnica do encerramento:

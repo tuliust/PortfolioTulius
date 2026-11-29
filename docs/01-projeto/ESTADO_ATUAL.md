@@ -1,5 +1,11 @@
 # Estado atual — PortfolioTulius
 
+## Confirmação do release e do encerramento documental — 29/11/2026
+
+Release estável [v1.0.0](https://github.com/tuliust/PortfolioTulius/releases/tag/v1.0.0) publicado em 29/11/2026 às 19:05:39 UTC, não draft nem pre-release, marcado latest; tag aponta ao SHA `4f8c5a43b8efe101e0a06c8c391848f0a15b273c` (commit de encerramento exclusivamente documental). [Validate #46298620882](https://github.com/tuliust/PortfolioTulius/actions/runs/46298620882) e [Export Docs #46298620873](https://github.com/tuliust/PortfolioTulius/actions/runs/46298620873) SUCCESS nesse SHA. Vercel Production READY no mesmo SHA (deployment `dpl_jkBRZbhp7GkAD7N6LEmxza6iGjqX`), domínio principal e WWW. Supabase ACTIVE_HEALTHY na consulta. Não houve nova P3 nesse SHA documental; a evidência funcional de `b3460b1` permanece distinta. A tag não deve ser movida por futuras atualizações documentais.
+
+A revisão posterior é exclusivamente de documentação e roteamento; não altera a referência funcional nem a tag publicada. [Leia primeiro](LEIA_PRIMEIRO_PORTFOLIOTULIUS.md).
+
 ## Encerramento oficial do produto — 29/11/2026
 
 O proprietário declarou o projeto oficialmente finalizado. A fase de desenvolvimento está encerrada; manutenção somente pontual e explicitamente solicitada. [Termo de encerramento](../06-governanca/ENCERRAMENTO_OFICIAL_2026-11-29.md).

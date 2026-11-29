@@ -1,5 +1,21 @@
 # PortfolioTulius — documentação temática
 
+## Release confirmado e organização das fontes — 29/11/2026
+
+Release estável [v1.0.0](https://github.com/tuliust/PortfolioTulius/releases/tag/v1.0.0) publicado em 29/11/2026 às 19:05:39 UTC, não draft nem pre-release, marcado latest; tag aponta ao SHA `4f8c5a43b8efe101e0a06c8c391848f0a15b273c` (commit de encerramento exclusivamente documental). [Validate #46298620882](https://github.com/tuliust/PortfolioTulius/actions/runs/46298620882) e [Export Docs #46298620873](https://github.com/tuliust/PortfolioTulius/actions/runs/46298620873) SUCCESS nesse SHA. Vercel Production READY no mesmo SHA (deployment `dpl_jkBRZbhp7GkAD7N6LEmxza6iGjqX`), domínio principal e WWW. Supabase ACTIVE_HEALTHY na consulta. Não houve nova P3 nesse SHA documental; a evidência funcional de `b3460b1` permanece distinta. A tag não deve ser movida por futuras atualizações documentais.
+
+### Cinco guias de orientação
+
+- [Leia primeiro — PortfolioTulius](01-projeto/LEIA_PRIMEIRO_PORTFOLIOTULIUS.md)
+- [Produto e design — PortfolioTulius](02-design/PRODUTO_E_DESIGN_PORTFOLIOTULIUS.md)
+- [Arquitetura e CMS — PortfolioTulius](03-cms/ARQUITETURA_E_CMS_PORTFOLIOTULIUS.md)
+- [Ambientes e operação — PortfolioTulius](05-operacao/AMBIENTES_E_OPERACAO_PORTFOLIOTULIUS.md)
+- [Decisões e standby — PortfolioTulius](06-governanca/DECISOES_E_STANDBY_PORTFOLIOTULIUS.md)
+
+**Política de fontes a partir de 29/11/2026:** um único README de orientação no Projeto ChatGPT, apontando para a documentação canônica viva da main. Os cinco snapshots privados anteriores devem ser preservados fora das fontes ativas, em arquivo privado; nunca publicados integralmente no Git público. A substituição na interface do Projeto é manual, não realizada pelo GitHub. Se uma tarefa precisar de contexto editorial ou evidência privada não presente nos guias, solicitar acesso ao arquivo privado pertinente; não inferir nem publicar. Não recriar snapshots ativos por rotina.
+
+Os guias acima são pontos de entrada, não cópias dos documentos canônicos. O mapa temático abaixo continua vigente.
+
 ## Encerramento oficial do produto — 29/11/2026
 
 Produto oficialmente finalizado por decisão expressa do proprietário. Consulte o [termo de encerramento e notas da versão 1.0.0](06-governanca/ENCERRAMENTO_OFICIAL_2026-11-29.md), a [referência técnica](01-projeto/ESTADO_ATUAL.md) e a [matriz de testes](05-operacao/TESTES_E_HOMOLOGACAO.md). [b3460b1](https://github.com/tuliust/PortfolioTulius/commit/b3460b162f94da08a15da78a268183538cc1b022), Vercel Production READY e domínio principal/WWW vinculados ao mesmo SHA na consulta de 29/11/2026. [Validate #45931530905](https://github.com/tuliust/PortfolioTulius/actions/runs/45931530905), [P3 Lighthouse #45931530897](https://github.com/tuliust/PortfolioTulius/actions/runs/45931530897), [PDF Visual QA #45931530856](https://github.com/tuliust/PortfolioTulius/actions/runs/45931530856), [Hygiene Audit #45931530985](https://github.com/tuliust/PortfolioTulius/actions/runs/45931530985) e [Export Docs #45931530900](https://github.com/tuliust/PortfolioTulius/actions/runs/45931530900) **SUCCESS**. O gate P3 confirmou o SHA servido. Validate: 315/315 testes, 68 arquivos, formatação, TypeScript, build e smoke offline. P3: zero falhas browser; P5 público 3/3, zero mutações; P6 PASS. LCP mediano mobile 3,216 s (performance 91; amostras 3,656 / 3,216 / 3,205 s), desktop 0,953 s (99). Acessibilidade, SEO e boas práticas 100 na primeira amostra de cada dispositivo. Higiene: 26 testes de guardas e reconciliação offline do snapshot de 24/11, sem escrita nem prova de restore. A missão Work e os itens de standby permanecem registros de diagnóstico/hipóteses, não plano de execução automático.
@@ -58,4 +74,4 @@ Não remover os encaminhadores, evidências ou arquivos de runtime por conveniê
 - [Backups e recuperação](05-operacao/BACKUP_E_RECUPERACAO.md): aceite administrativo de 20/11 e verificação posterior de 21/11; restore real integral não executado.
 - [Termo de encerramento da consolidação original](06-governanca/ENCERRAMENTO_CONSOLIDACAO_2026-11-11.md) e [histórico anterior](historico/README.md).
 
-Os cinco snapshots privados do Projeto ChatGPT não sincronizam com GitHub. Não publicar conteúdo privado; seguir o [protocolo de atualização](06-governanca/PROTOCOLO_ATUALIZACAO_DOCUMENTAL.md).
+Os snapshots privados anteriores são históricos e não sincronizam com GitHub. A orientação ativa passa a ser o README único após substituição manual; seguir o [protocolo de atualização](06-governanca/PROTOCOLO_ATUALIZACAO_DOCUMENTAL.md).

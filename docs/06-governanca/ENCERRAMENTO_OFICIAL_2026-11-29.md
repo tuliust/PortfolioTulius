@@ -30,13 +30,13 @@ Os riscos históricos, inclusive backup/recuperação e credenciais, seguem conf
 
 ## 5. Notas de release — v1.0.0
 
-**Título sugerido:** PortfolioTulius v1.0.0 — Encerramento oficial
+**Título publicado:** PortfolioTulius v1.0.0 — Encerramento oficial
 
 Primeira versão oficial de referência do portfólio editorial e CMS, consolidando a experiência pública responsiva, a gestão administrativa de conteúdo, resultados e projetos profissionais, exportação PDF e a infraestrutura de publicação. Inclui as correções e otimizações de navegação, responsividade e mídia incorporadas até a referência técnica acima. O encerramento do desenvolvimento foi declarado em 29/11/2026; a manutenção futura será pontual e autorizada.
 
 **Validação:** cinco workflows SUCCESS no SHA técnico `b3460b162f94da08a15da78a268183538cc1b022`, 315 testes aprovados e orçamento LCP vigente atendido. Limitações de homologação e riscos residuais estão documentados; a release não implica nova validação de produção ou snapshot dos dados mutáveis do Supabase.
 
-**Publicação:** usar tag `v1.0.0`, sem mudar a versão do pacote, apontando ao commit documental de encerramento na main. Não sobrescrever tag/release existente. A criação do registro GitHub Releases é uma operação distinta; confirmar tag, SHA e URL antes de declarar publicação. Não anexar dumps, backups, credenciais ou conteúdo privado.
+**Publicação confirmada:** Release estável [v1.0.0](https://github.com/tuliust/PortfolioTulius/releases/tag/v1.0.0) publicado em 29/11/2026 às 19:05:39 UTC, não draft nem pre-release, marcado latest; tag aponta ao SHA `4f8c5a43b8efe101e0a06c8c391848f0a15b273c` (commit de encerramento exclusivamente documental). [Validate #46298620882](https://github.com/tuliust/PortfolioTulius/actions/runs/46298620882) e [Export Docs #46298620873](https://github.com/tuliust/PortfolioTulius/actions/runs/46298620873) SUCCESS nesse SHA. Vercel Production READY no mesmo SHA (deployment `dpl_jkBRZbhp7GkAD7N6LEmxza6iGjqX`), domínio principal e WWW. Supabase ACTIVE_HEALTHY na consulta. Não houve nova P3 nesse SHA documental; a evidência funcional de `b3460b1` permanece distinta. A tag não deve ser movida por futuras atualizações documentais. Sem anexos adicionais; o código-fonte automático do GitHub não inclui o banco mutável nem backups privados.
 
 ## 6. Referências canônicas
 

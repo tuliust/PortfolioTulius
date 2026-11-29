@@ -1,5 +1,13 @@
 # Decisões vigentes do proprietário
 
+## Release publicado e simplificação das fontes — 29/11/2026
+
+Release estável [v1.0.0](https://github.com/tuliust/PortfolioTulius/releases/tag/v1.0.0) publicado em 29/11/2026 às 19:05:39 UTC, não draft nem pre-release, marcado latest; tag aponta ao SHA `4f8c5a43b8efe101e0a06c8c391848f0a15b273c` (commit de encerramento exclusivamente documental). [Validate #46298620882](https://github.com/tuliust/PortfolioTulius/actions/runs/46298620882) e [Export Docs #46298620873](https://github.com/tuliust/PortfolioTulius/actions/runs/46298620873) SUCCESS nesse SHA. Vercel Production READY no mesmo SHA (deployment `dpl_jkBRZbhp7GkAD7N6LEmxza6iGjqX`), domínio principal e WWW. Supabase ACTIVE_HEALTHY na consulta. Não houve nova P3 nesse SHA documental; a evidência funcional de `b3460b1` permanece distinta. A tag não deve ser movida por futuras atualizações documentais.
+
+**Política de fontes a partir de 29/11/2026:** um único README de orientação no Projeto ChatGPT, apontando para a documentação canônica viva da main. Os cinco snapshots privados anteriores devem ser preservados fora das fontes ativas, em arquivo privado; nunca publicados integralmente no Git público. A substituição na interface do Projeto é manual, não realizada pelo GitHub. Se uma tarefa precisar de contexto editorial ou evidência privada não presente nos guias, solicitar acesso ao arquivo privado pertinente; não inferir nem publicar. Não recriar snapshots ativos por rotina.
+
+A decisão supera a preferência anterior de atualizar cinco snapshots ativos em lote. Os registros históricos permanecem preservados.
+
 ## Encerramento oficial do produto — 29/11/2026
 
 **Decisão expressa do proprietário:** projeto oficialmente finalizado em 29/11/2026. Encerrar desenvolvimento e consolidar documentação da main, preparar/publicar release GitHub da versão existente 1.0.0 conforme capacidade de publicação. A manutenção futura será pontual, somente sob pedido específico. Preservar design, conteúdo, dados, segurança, CI e publicação. As sugestões da revisão editorial anterior não foram aprovadas para implementação; não são pendências obrigatórias. Não alterar classificação de riscos, aceites históricos ou limites de homologação. A missão Work adicional e o backlog permanecem inativos. [Termo oficial](ENCERRAMENTO_OFICIAL_2026-11-29.md).

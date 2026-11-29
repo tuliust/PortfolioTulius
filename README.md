@@ -30,8 +30,8 @@ Requer Node 24 compatível e pnpm. Configurar somente variáveis publicáveis de
 
 ## Estado e publicação
 
-Versão de referência do produto: `1.0.0` (versão existente no pacote). Release GitHub: notas preparadas no termo; a publicação da tag/release deve ser confirmada no GitHub Releases, não inferida deste documento.
+Versão de referência do produto: `1.0.0` (versão existente no pacote). Release GitHub estável: [v1.0.0](https://github.com/tuliust/PortfolioTulius/releases/tag/v1.0.0), publicado e verificado em 29/11/2026, tag no SHA `4f8c5a43b8efe101e0a06c8c391848f0a15b273c`. Consulte [Leia primeiro](docs/01-projeto/LEIA_PRIMEIRO_PORTFOLIOTULIUS.md) e os guias temáticos.
 
 A Vercel publica a partir da `main`; pushes documentais também podem gerar deployment. O [estado técnico consolidado](docs/01-projeto/ESTADO_ATUAL.md) reúne os ajustes recentes e as evidências por SHA. O [guia de testes](docs/05-operacao/TESTES_E_HOMOLOGACAO.md) mantém o limite LCP mobile de 3,5 s e os resultados completos; publicação READY não equivale a P3 SUCCESS.
 
-[Histórico organizado](docs/historico/README.md) · [Versões anteriores do índice e estado](docs/historico/consolidacao-2026-11-25/README.md). Fontes privadas do Projeto ChatGPT, dumps e backups não pertencem ao Git público.
+[Histórico organizado](docs/historico/README.md) · [Versões anteriores do índice e estado](docs/historico/consolidacao-2026-11-25/README.md). Fontes privadas históricas, dumps e backups não pertencem ao Git público. O Projeto ChatGPT usa um README de orientação para consulta aos guias vivos após substituição manual.

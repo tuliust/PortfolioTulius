@@ -1,5 +1,11 @@
 # Vercel, publicação e SEO
 
+## Publicação da referência de release — 29/11/2026
+
+Release estável [v1.0.0](https://github.com/tuliust/PortfolioTulius/releases/tag/v1.0.0) publicado em 29/11/2026 às 19:05:39 UTC, não draft nem pre-release, marcado latest; tag aponta ao SHA `4f8c5a43b8efe101e0a06c8c391848f0a15b273c` (commit de encerramento exclusivamente documental). [Validate #46298620882](https://github.com/tuliust/PortfolioTulius/actions/runs/46298620882) e [Export Docs #46298620873](https://github.com/tuliust/PortfolioTulius/actions/runs/46298620873) SUCCESS nesse SHA. Vercel Production READY no mesmo SHA (deployment `dpl_jkBRZbhp7GkAD7N6LEmxza6iGjqX`), domínio principal e WWW. Supabase ACTIVE_HEALTHY na consulta. Não houve nova P3 nesse SHA documental; a evidência funcional de `b3460b1` permanece distinta. A tag não deve ser movida por futuras atualizações documentais.
+
+A atualização de documentação posterior pode gerar novo deployment automático. Verificar pelo SHA; não promover ou refazer deploy manual para alinhar uma tag histórica.
+
 ## Publicação homologada da otimização de Olá — 26/11/2026
 
 Deployment [3piosneNQVnviprCDs96f6vChsK7](https://vercel.com/tuliust/portfolio-tulius/3piosneNQVnviprCDs96f6vChsK7), Production READY, SHA [197a41d](https://github.com/tuliust/PortfolioTulius/commit/197a41d2996ea06071b0f50cf080711bcde4c286), aliases principal e WWW, gate P3 confirmou SHA servido. Validate, P3, PDF Visual QA e Export Docs SUCCESS. HTTPS principal/WWW, robots e sitemap responderam 200; quatro rotas administrativas responderam com X-Robots-Tag noindex e Chromium confirmou redirecionamento anônimo nas três protegidas testadas. HTTP puro não foi confirmado (ECONNRESET no sandbox), WWW serviu 200 sem redirecionamento; não alterar domínio ou infraestrutura por inferência. Nenhum deploy manual. [Testes](../05-operacao/TESTES_E_HOMOLOGACAO.md).

@@ -50,7 +50,7 @@ Para staging, usar **somente Supabase CLI + Docker local**, `supabase/config.tom
 
 ## Roteamento documental vigente (11/11/2026)
 
-Ler [índice temático](docs/README.md) e o contrato do assunto antes de editar. O [estado consolidado](docs/01-projeto/ESTADO_ATUAL.md), o código `main` e os serviços reais por SHA prevalecem sobre relatórios datados. Itens em [standby](docs/06-governanca/BACKLOG_STANDBY.md) não são ordens automáticas; seguir [guia de IA](docs/06-governanca/GUIA_USO_POR_IA.md). Preservar todas as demais regras de design, branch, segurança, segredos e deploy deste arquivo.
+Ler [Leia primeiro](docs/01-projeto/LEIA_PRIMEIRO_PORTFOLIOTULIUS.md), [índice temático](docs/README.md) e o contrato do assunto antes de editar. O README único de orientação do Projeto ChatGPT aponta aos guias vivos; snapshots privados históricos não pertencem ao Git público. O [estado consolidado](docs/01-projeto/ESTADO_ATUAL.md), o código `main` e os serviços reais por SHA prevalecem sobre relatórios datados. Itens em [standby](docs/06-governanca/BACKLOG_STANDBY.md) não são ordens automáticas; seguir [guia de IA](docs/06-governanca/GUIA_USO_POR_IA.md). Preservar todas as demais regras de design, branch, segurança, segredos e deploy deste arquivo.
 
 
 ## Arquivo histórico após Etapa 03
