@@ -1,4 +1,9 @@
 # Backlog STANDBY — não executar
+
+## Encerramento oficial do produto — 29/11/2026
+
+A declaração de encerramento não reabre nem encerra tecnicamente os itens ST-01 a ST-12. A última homologação em [b3460b1](https://github.com/tuliust/PortfolioTulius/commit/b3460b162f94da08a15da78a268183538cc1b022) teve P3/P6 SUCCESS, mediana LCP mobile 3,216 s; o risco de oscilação e a meta adicional de 2,5 s/95 continuam distintos. A reconciliação offline de migrations passou, sem provar restore. A missão Work permanece diagnóstico, sem autorização de execução. Nenhum item é impeditivo do aceite administrativo atual nem recebe autorização nova. [Termo oficial](ENCERRAMENTO_OFICIAL_2026-11-29.md).
+
 **Estado:** suspenso para futuras solicitações · **Revisão documental:** 16/11/2026. Nenhuma pendência é reaberta por esta atualização. O produto já está concluído; esta lista não autoriza intervenções.
 
 ## Evidência adicional ao risco ST-01 — 16/11/2026

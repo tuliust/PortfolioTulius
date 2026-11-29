@@ -1,6 +1,6 @@
 # PortfolioTulius — portfólio editorial e CMS
 
-Site profissional de comunicação, jornalismo, estratégia e projetos em [tulius.work](https://tulius.work/). O produto foi finalizado e recebeu manutenção pontual autorizada. Consulte o estado técnico vigente para distinguir mudanças publicadas, testes aprovados e riscos ainda abertos.
+Site profissional de comunicação, jornalismo, estratégia e projetos em [tulius.work](https://tulius.work/). **Produto oficialmente finalizado em 29/11/2026**, por decisão do proprietário. Fase de desenvolvimento encerrada; manutenção pontual somente sob solicitação. Consulte o [termo de encerramento oficial](docs/06-governanca/ENCERRAMENTO_OFICIAL_2026-11-29.md) e a referência técnica homologada.
 
 **Stack:** React 19, TypeScript, Vite, Tailwind CSS v4, Supabase (PostgreSQL/Auth/Storage) e Vercel. Repositório público na branch `main`.
 
@@ -29,6 +29,8 @@ Site profissional de comunicação, jornalismo, estratégia e projetos em [tuliu
 Requer Node 24 compatível e pnpm. Configurar somente variáveis publicáveis de [.env.example](.env.example) em `.env.local` não versionado, executar `pnpm install --frozen-lockfile`, `pnpm dev`. Testar com `pnpm check` (formatação, TypeScript, testes e build).
 
 ## Estado e publicação
+
+Versão de referência do produto: `1.0.0` (versão existente no pacote). Release GitHub: notas preparadas no termo; a publicação da tag/release deve ser confirmada no GitHub Releases, não inferida deste documento.
 
 A Vercel publica a partir da `main`; pushes documentais também podem gerar deployment. O [estado técnico consolidado](docs/01-projeto/ESTADO_ATUAL.md) reúne os ajustes recentes e as evidências por SHA. O [guia de testes](docs/05-operacao/TESTES_E_HOMOLOGACAO.md) mantém o limite LCP mobile de 3,5 s e os resultados completos; publicação READY não equivale a P3 SUCCESS.
 

@@ -1,5 +1,9 @@
 # PortfolioTulius
 
+## Encerramento oficial do produto — 29/11/2026
+
+Produto oficialmente finalizado por decisão do proprietário. Consulte o [termo de encerramento](docs/06-governanca/ENCERRAMENTO_OFICIAL_2026-11-29.md). Intervenções futuras somente mediante solicitação explícita e limitada; preservar design, conteúdo, dados e infraestrutura. O backlog e missões propostas não constituem autorização. Não arquivar/desativar o repositório, serviços ou workflows por inferência.
+
 Portfólio editorial com CMS, desenvolvido em React 19, TypeScript, Vite, Tailwind CSS v4 e Supabase. O desenvolvimento é feito localmente com Codex/VS Code; a Vercel é o destino de publicação.
 
 ## Regras de trabalho

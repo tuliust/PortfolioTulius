@@ -1,5 +1,15 @@
 # Testes, CI e homologação
 
+## Encerramento oficial do produto — 29/11/2026
+
+Referência técnica do encerramento:
+
+[b3460b1](https://github.com/tuliust/PortfolioTulius/commit/b3460b162f94da08a15da78a268183538cc1b022), Vercel Production READY e domínio principal/WWW vinculados ao mesmo SHA na consulta de 29/11/2026. [Validate #45931530905](https://github.com/tuliust/PortfolioTulius/actions/runs/45931530905), [P3 Lighthouse #45931530897](https://github.com/tuliust/PortfolioTulius/actions/runs/45931530897), [PDF Visual QA #45931530856](https://github.com/tuliust/PortfolioTulius/actions/runs/45931530856), [Hygiene Audit #45931530985](https://github.com/tuliust/PortfolioTulius/actions/runs/45931530985) e [Export Docs #45931530900](https://github.com/tuliust/PortfolioTulius/actions/runs/45931530900) **SUCCESS**. O gate P3 confirmou o SHA servido. Validate: 315/315 testes, 68 arquivos, formatação, TypeScript, build e smoke offline. P3: zero falhas browser; P5 público 3/3, zero mutações; P6 PASS. LCP mediano mobile 3,216 s (performance 91; amostras 3,656 / 3,216 / 3,205 s), desktop 0,953 s (99). Acessibilidade, SEO e boas práticas 100 na primeira amostra de cada dispositivo. Higiene: 26 testes de guardas e reconciliação offline do snapshot de 24/11, sem escrita nem prova de restore.
+
+A meta operacional mobile ≤3,5 s foi atingida na mediana; a meta adicional 2,5 s/95 não foi atingida nessa rodada. P5 administrativo 22/22 sem escrita permanece evidência de `ca63496`, não nova execução no SHA acima. PDF Visual QA é sintética, não nova exportação real; aceite real de 18/11 preservado. Safari/iPhone físico, ensaio integral autenticado de escrita, restore real dos dumps recentes, RPO/RTO e verificação independente das métricas editoriais não comprovados. O aceite de encerramento não altera a classificação dos riscos nem reabre standby.
+
+A missão adicional Work W1–W10 não é requisito impeditivo do encerramento administrativo nem autorização de execução. As evidências abaixo são históricas e preservadas; a nova SHA exclusivamente documental não recebe os resultados acima como testes próprios.
+
 ## Navegação React e último P3 funcional verificado — 26/11/2026
 
 No SHA [02aebe1](https://github.com/tuliust/PortfolioTulius/commit/02aebe10e954f1842288d4e112559c4eee3d9251), [P3 #45930905630](https://github.com/tuliust/PortfolioTulius/actions/runs/45930905630) SUCCESS com SHA de produção verificado, P6 PASS, zero falhas browser, 38 capturas sem falhas e P5 público 3/3 com zero mutações. Os novos casos de 768×1024 e 844×390 passaram. LCP mobile 4,307/3,133/3,128 s, mediana 3,133 s e performance 92. Desktop 0,891 s/99 (medianas). FCP mobile mediano 2,036 s, CLS 0 e TBT mediano 15 ms, com uma amostra de 982 ms. A meta adicional de 2,5 s/95 mobile segue em aberto. A recompressão anterior em [66f6e72](https://github.com/tuliust/PortfolioTulius/commit/66f6e7259e2906396e9d8c4cf8f7141a133fa1f4) passou em [P3 #45930317060](https://github.com/tuliust/PortfolioTulius/actions/runs/45930317060) e [PDF Visual QA #45930317044](https://github.com/tuliust/PortfolioTulius/actions/runs/45930317044).

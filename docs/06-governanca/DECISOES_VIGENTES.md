@@ -1,5 +1,9 @@
 # Decisões vigentes do proprietário
 
+## Encerramento oficial do produto — 29/11/2026
+
+**Decisão expressa do proprietário:** projeto oficialmente finalizado em 29/11/2026. Encerrar desenvolvimento e consolidar documentação da main, preparar/publicar release GitHub da versão existente 1.0.0 conforme capacidade de publicação. A manutenção futura será pontual, somente sob pedido específico. Preservar design, conteúdo, dados, segurança, CI e publicação. As sugestões da revisão editorial anterior não foram aprovadas para implementação; não são pendências obrigatórias. Não alterar classificação de riscos, aceites históricos ou limites de homologação. A missão Work adicional e o backlog permanecem inativos. [Termo oficial](ENCERRAMENTO_OFICIAL_2026-11-29.md).
+
 ## Encerramento formal da auditoria de backup, recuperação e credenciais — 20/11/2026
 
 **Decisão expressa do proprietário:** encerrar o ciclo de auditoria de 18–20/11/2026 **sem executar restauração real dos dumps PostgreSQL**, aceitando formalmente o **risco residual de restaurabilidade integral não comprovada**. A aceitação é uma decisão de encerramento e gestão de risco, **não** evidência de que a recuperação funciona, de correção do risco ou de que os backups sejam completos. Nenhum restore, clone com dados reais ou importação está autorizado por esta decisão. O ambiente P5 continua exclusivamente sintético.

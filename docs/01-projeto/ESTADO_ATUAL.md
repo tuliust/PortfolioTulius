@@ -1,5 +1,17 @@
 # Estado atual — PortfolioTulius
 
+## Encerramento oficial do produto — 29/11/2026
+
+O proprietário declarou o projeto oficialmente finalizado. A fase de desenvolvimento está encerrada; manutenção somente pontual e explicitamente solicitada. [Termo de encerramento](../06-governanca/ENCERRAMENTO_OFICIAL_2026-11-29.md).
+
+[b3460b1](https://github.com/tuliust/PortfolioTulius/commit/b3460b162f94da08a15da78a268183538cc1b022), Vercel Production READY e domínio principal/WWW vinculados ao mesmo SHA na consulta de 29/11/2026. [Validate #45931530905](https://github.com/tuliust/PortfolioTulius/actions/runs/45931530905), [P3 Lighthouse #45931530897](https://github.com/tuliust/PortfolioTulius/actions/runs/45931530897), [PDF Visual QA #45931530856](https://github.com/tuliust/PortfolioTulius/actions/runs/45931530856), [Hygiene Audit #45931530985](https://github.com/tuliust/PortfolioTulius/actions/runs/45931530985) e [Export Docs #45931530900](https://github.com/tuliust/PortfolioTulius/actions/runs/45931530900) **SUCCESS**. O gate P3 confirmou o SHA servido. Validate: 315/315 testes, 68 arquivos, formatação, TypeScript, build e smoke offline. P3: zero falhas browser; P5 público 3/3, zero mutações; P6 PASS. LCP mediano mobile 3,216 s (performance 91; amostras 3,656 / 3,216 / 3,205 s), desktop 0,953 s (99). Acessibilidade, SEO e boas práticas 100 na primeira amostra de cada dispositivo. Higiene: 26 testes de guardas e reconciliação offline do snapshot de 24/11, sem escrita nem prova de restore.
+
+Supabase ACTIVE_HEALTHY (PostgreSQL 17): 14 seções, 13 publicadas/visíveis, 42 painéis, 28 blocos, 56 placements, seis trajetórias publicadas, 54 mídias publicadas; 22/22 tabelas públicas com RLS, 41 policies, 13 migrations; 107 objetos Storage (50 públicos, 56 privados, 1 vídeo). Contagens obtidas em leitura de 29/11; não equivalem a verificação integral de integridade, direitos de mídia ou recuperação.
+
+A meta operacional mobile ≤3,5 s foi atingida na mediana; a meta adicional 2,5 s/95 não foi atingida nessa rodada. P5 administrativo 22/22 sem escrita permanece evidência de `ca63496`, não nova execução no SHA acima. PDF Visual QA é sintética, não nova exportação real; aceite real de 18/11 preservado. Safari/iPhone físico, ensaio integral autenticado de escrita, restore real dos dumps recentes, RPO/RTO e verificação independente das métricas editoriais não comprovados. O aceite de encerramento não altera a classificação dos riscos nem reabre standby.
+
+Este encerramento é exclusivamente documental: não altera runtime, CMS, infraestrutura ou mídias. A nova SHA documental deve ser verificada separadamente; nenhuma nova medição é inferida.
+
 ## Homologação final da correção de fragmentos e diagnóstico para Work — 26/11/2026
 
 SHA [5815875](https://github.com/tuliust/PortfolioTulius/commit/5815875a8f562d98ace37d8261799cb36bab607f), Production READY e P3/Validate/PDF Visual QA/Export Docs SUCCESS, 314/314 testes em 68 arquivos, zero falhas browser, 38 capturas sem falhas. LCP mobile mediano 3,273 s/90 (pior amostra 4,383 s), desktop 0,943 s/99; orçamento P6 PASS. A oscilação não comprova regressão causada pela correção de URL. O [roteiro Work W1–W10](../05-operacao/MISSAO_PERFORMANCE_E_HOMOLOGACAO_WORK.md) registra os gargalos, metas adicionais (2,5 s/95 mobile) e cobertura ainda não comprovada. É proposta de missão futura, não alteração funcional ou autorização automática. [Evidências](../05-operacao/TESTES_E_HOMOLOGACAO.md).

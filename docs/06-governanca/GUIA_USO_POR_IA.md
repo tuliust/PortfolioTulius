@@ -1,5 +1,9 @@
 # Guia para ChatGPT, Codex e outras IAs
 
+## Encerramento oficial do produto — 29/11/2026
+
+O desenvolvimento foi oficialmente encerrado por decisão do proprietário. Iniciar qualquer intervenção futura pelo [termo oficial](ENCERRAMENTO_OFICIAL_2026-11-29.md), [índice](../README.md), estado real por SHA e guia temático. Não transformar recomendações anteriores, missão Work ou standby em tarefas automáticas. Não considerar release, aceite administrativo ou deployment READY como certificação de todos os ensaios.
+
 ## Pontos de entrada após a consolidação de 25/11/2026
 
 Começar pelo [índice temático](../README.md) e [estado atual](../01-projeto/ESTADO_ATUAL.md), com a matriz de commits recentes e limites de homologação. Os textos anteriores foram preservados integralmente no [arquivo histórico](../historico/consolidacao-2026-11-25/README.md); os encaminhadores antigos continuam no mesmo caminho. Não interpretar o arquivamento como exclusão de dependências, nova autorização ou alteração dos cinco snapshots privados.
