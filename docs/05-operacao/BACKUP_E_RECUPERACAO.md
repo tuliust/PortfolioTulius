@@ -305,3 +305,7 @@ Documentos de 11/11 registraram:
 Identificar SHA/ambiente/objeto do incidente; preservar logs e backups privados; restaurar em clone compatível isolado/loopback; conferir linhas, FKs, RLS, migrations, objetos/hashes; ensaiar rollback de operações SQL e compensação Storage. Somente então propor ação produtiva específica.
 
 **Nunca usar** `supabase seed.sql`, `link`, `db push` ou exclusão para validar mera documentação. [Relatório anterior](../P2_RESTORE_CONTINUIDADE_2026-11-10.md) · [Supabase](../04-infraestrutura/SUPABASE.md).
+
+## Checkpoint organizacional — 08/12/2026
+
+A pasta técnica privada de backup foi localizada na hierarquia Drive. Contém pacote PostgreSQL de 19/11, conjunto Storage de 18/11 e três SQLs avulsos cujos checksums SHA-256 informados pelo Drive coincidem com o respectivo manifesto. Os tamanhos diferem dos SQLs do conjunto local de 19/11; preservar ambos como conjuntos distintos até comparação, sem inferir igualdade ou restore integral. Caminhos privados, identificadores e hashes individuais ficam no registro central privado. O bundle Git do checkpoint `41da904` permanece não localizado; as 13 versões e nomes das migrations coincidem com o ledger Supabase. A conferência não altera o aceite anterior de risco residual nem certifica restaurabilidade integral. [Issue #3](https://github.com/tuliust/PortfolioTulius/issues/3#issuecomment-7527550316). Não integrar este complemento se o merge disparar nova publicação em produção.
