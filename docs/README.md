@@ -1,5 +1,7 @@
 # PortfolioTulius — documentação temática
 
+> **Navegação vigente — 10/12/2026.** Para a organização de 10/12, consultar [backup e recuperação](05-operacao/BACKUP_E_RECUPERACAO.md). A navegação temática continua pelos diretórios [projeto](01-projeto/), [design](02-design/), [CMS](03-cms/), [infraestrutura](04-infraestrutura/), [operação](05-operacao/) e [governança](06-governanca/). Relatórios datados da raiz de `docs/` e [histórico](historico/README.md) são evidências de seus cortes; não criar novos mestres redundantes. Materiais privados permanecem fora do Git público.
+
 ## Release confirmado e organização das fontes — 29/11/2026
 
 Release estável [v1.0.0](https://github.com/tuliust/PortfolioTulius/releases/tag/v1.0.0) publicado em 29/11/2026 às 19:05:39 UTC, não draft nem pre-release, marcado latest; tag aponta ao SHA `4f8c5a43b8efe101e0a06c8c391848f0a15b273c` (commit de encerramento exclusivamente documental). [Validate #46298620882](https://github.com/tuliust/PortfolioTulius/actions/runs/46298620882) e [Export Docs #46298620873](https://github.com/tuliust/PortfolioTulius/actions/runs/46298620873) SUCCESS nesse SHA. Vercel Production READY no mesmo SHA (deployment `dpl_jkBRZbhp7GkAD7N6LEmxza6iGjqX`), domínio principal e WWW. Supabase ACTIVE_HEALTHY na consulta. Não houve nova P3 nesse SHA documental; a evidência funcional de `b3460b1` permanece distinta. A tag não deve ser movida por futuras atualizações documentais.

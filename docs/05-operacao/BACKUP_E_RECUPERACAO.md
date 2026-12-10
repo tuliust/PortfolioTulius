@@ -305,3 +305,16 @@ Documentos de 11/11 registraram:
 Identificar SHA/ambiente/objeto do incidente; preservar logs e backups privados; restaurar em clone compatível isolado/loopback; conferir linhas, FKs, RLS, migrations, objetos/hashes; ensaiar rollback de operações SQL e compensação Storage. Somente então propor ação produtiva específica.
 
 **Nunca usar** `supabase seed.sql`, `link`, `db push` ou exclusão para validar mera documentação. [Relatório anterior](../P2_RESTORE_CONTINUIDADE_2026-11-10.md) · [Supabase](../04-infraestrutura/SUPABASE.md).
+
+## Checkpoint organizacional — 08/12/2026
+
+A pasta técnica privada de backup foi localizada na hierarquia Drive. Contém pacote PostgreSQL de 19/11, conjunto Storage de 18/11 e três SQLs avulsos cujos checksums SHA-256 informados pelo Drive coincidem com o respectivo manifesto. Os tamanhos diferem dos SQLs do conjunto local de 19/11; preservar ambos como conjuntos distintos até comparação, sem inferir igualdade ou restore integral. Caminhos privados, identificadores e hashes individuais ficam no registro central privado. O bundle Git do checkpoint `41da904` permanece não localizado; as 13 versões e nomes das migrations coincidem com o ledger Supabase. A conferência não altera o aceite anterior de risco residual nem certifica restaurabilidade integral. [Issue #3](https://github.com/tuliust/PortfolioTulius/issues/3#issuecomment-7527550316). Não integrar este complemento se o merge disparar nova publicação em produção.
+
+## Fechamento organizacional — 10/12/2026
+
+Este checkpoint complementa e prevalece sobre as pendências de organização datadas de 08/12. O corte refere-se à auditoria Windows e não a um novo deploy.
+
+- Clone local alinhado ao corte `41da904`, árvore limpa, um worktree principal.
+- Três SQLs do conjunto correspondente de 19/11 foram conferidos por tamanho e SHA-256 com os metadados remotos; outro conjunto local tem conteúdo distinto e deve ser preservado separadamente. A comparação não exigiu leitura ou execução dos SQLs.
+- Nenhum bundle Git foi localizado na varredura examinada; cobertura independente do HEAD não comprovada. A conferência histórica de 143 objetos de Storage permanece válida para seu corte, não comprova restauração integral de PostgreSQL/Storage.
+- Não foram autorizados novos bundles Git. Preservar backups existentes, branches e arquivos únicos. Homologação e recuperação funcional são frentes separadas. Não publicar nem alterar dados ou configuração apenas para integrar documentação.
